@@ -1,0 +1,12 @@
+# Project-local arduino-cli config for iomcp.
+# Toolchain packages still use the shared macOS data dir (~Library/Arduino15)
+# unless you override directories.* below.
+#
+# Usage:
+#   arduino-cli --config-file firmware/arduino-cli.yaml <command>
+#   # or:
+#   export ARDUINO_CONFIG_FILE="$PWD/firmware/arduino-cli.yaml"
+
+board_manager:
+  additional_urls:
+    - https://espressif.github.io/arduino-esp32/package_esp32_index.json
