@@ -112,3 +112,4 @@ JSON on stdout; exit 0 on success.
 - Firmware holds state until power cycle (no NVS in v1).
 - USB-C is both power and the command channel — not a Linux login shell.
 - Only one process should open the serial port at a time (close `arduino-cli monitor` / `screen` before running `iomcp`).
+- For end-to-end board setup, use the project skill at `.cursor/skills/provision-esp32/SKILL.md`.
